@@ -1,0 +1,13 @@
+# Compilation
+*.o
+*.exe
+bataille
+tests
+!tests/
+build/
+cmake-build-*/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
